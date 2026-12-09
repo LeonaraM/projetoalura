@@ -1,0 +1,171 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --cor-primaria: #D9C9BA;
+    --cor-secundaria: #243040;
+    --cor-terciaria: #939ABF;
+    --cor-texto: #1F1F26;
+    --cor-quaternaria: #000000;
+
+    --fonte-principal: "Montserrat", sans-serif;
+    --fonte-secundaria: "Krona One", sans-serif;
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Página */
+body {
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto);
+}
+
+/* Cabeçalho */
+.cabecalho {
+    padding: 2% 0% 0% 15%;
+}
+
+.cabecalho_menu {
+    display: flex;
+    gap: 80px;
+}
+
+.cabecalho_menu_link {
+    font-family: var(--fonte-principal);
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--cor-secundaria);
+    margin-right: 20px;
+}
+
+/* Destaque do título */
+.titulo-destaque {
+    color: var(--cor-secundaria);
+}
+
+/* Conteúdo principal */
+.apresentacao {
+    min-height: 100vh;
+    padding: 5% 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 82px;
+}
+
+/* Parte esquerda */
+.apresentacao_conteudo {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+/* Título */
+.apresentacao_conteudo_titulo {
+    font-size: 2.25rem;
+    font-family: var(--fonte-secundaria);
+    line-height: 1.3;
+}
+
+/* Texto */
+.apresentacao_conteudo_texto {
+    font-size: 1.5rem;
+    font-family: var(--fonte-principal);
+    line-height: 1.4;
+}
+
+/* Área dos links */
+.apresentacao_links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+}
+
+/* Título dos links */
+.apresentacao_links_subtitulo {
+    font-family: var(--fonte-secundaria);
+    font-weight: 400;
+    font-size: 1.5rem;
+}
+
+/* Botões */
+.apresentacao_links_link {
+    width: 50%;
+    padding: 21.5px 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    border: 3px solid var(--cor-terciaria);
+    border-radius: 8px;
+
+    text-align: center;
+    text-decoration: none;
+
+    font-size: 1.5rem;
+    font-weight: 600;
+    font-family: var(--fonte-principal);
+
+    color: var(--cor-quaternaria);
+}
+
+/* Ícones do Instagram e GitHub */
+.apresentacao_links_link img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    margin: 0;
+    border-radius: 0;
+}
+
+/* Sua foto */
+.apresentacao > img {
+    width: 400px;
+    height: auto;
+    border-radius: 10%;
+    margin: 0 15px;
+}
+
+/* Efeito ao passar o mouse */
+.apresentacao_links_link:hover {
+    background-color: var(--cor-texto);
+    color: var(--cor-primaria);
+}
+
+.apresentacao_imagem {
+    width: 50%; 
+}
+/* Rodapé */
+.rodape {
+    background-color: var(--cor-secundaria);
+    color: var(--cor-primaria);
+    text-align: center;
+    padding: 20px 0;
+    font-family: var(--fonte-principal);
+}
+
+@media (max-width:1200px) {
+    .cabecalho {
+        padding: 10%;
+    }
+    .cabecalho_menu {
+        justify-content: center;
+    }
+     .apresentacao {
+        flex-direction: column-reverse;
+       }
+     
+    .apresentacao_conteudo {
+        width:auto;
+      }
+    }
